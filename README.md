@@ -14,3 +14,10 @@ python -m unittest discover -s tests
 - Threat modeling and OWASP ASVS review
 
 References: [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/), [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/).
+
+
+## Download and contribute
+
+On the repository home page, select **Code → Download ZIP** and extract the files. No GitHub account is needed to download. You can also clone a copy with Git.
+
+Read the [remediation guide](docs/remediation.md), then run the sample audit using the commands above. Useful contributions include defensive checks, synthetic test fixtures and clearer explanations of a finding. Never include credentials or customer data in a public issue; use the process in [SECURITY.md](SECURITY.md).
